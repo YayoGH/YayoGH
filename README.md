@@ -1,6 +1,6 @@
 # Hola, soy Yael Ochoa
 
-Desarrollador web en Guadalajara. Hago aplicaciones web con agentes de IA y compruebo lo que entregan. Busco mi primer empleo, presencial o remoto.
+Desarrollador web en Guadalajara. Hago aplicaciones web con agentes de IA y compruebo lo que entregan. Busco mi primer puesto como desarrollador, presencial o remoto.
 
 **[Ver mi portafolio](https://yael-ochoa.vercel.app)** o escríbeme por [LinkedIn](https://www.linkedin.com/in/yael-isai-ochoa-guti%C3%A9rrez-184560378).
 
